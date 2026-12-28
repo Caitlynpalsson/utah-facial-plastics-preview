@@ -4,171 +4,80 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
-  <title>Claim Your New Website | Utah Facial Plastics x Edit Haus</title>
+  <title>Claim Your New Website | Utah Facial Plastics by Edit Haus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0E1014;
-      --paper: #161921;
-      --soft: #14171E;
-      --ink: #F4F0E8;
-      --muted: #B2ABA0;
-      --line: #262A35;
-      --brand: #D8BA82;
-      --accent: #C9A86A;
-      --strip-bg: #1A1E27;
-      --strip-ink: #F4F0E8;
-      --strip-muted: #B2ABA0;
-      --accent-on-dark: #E2C792;
-      --r: 14px;
+      --bg: #FAF7F2; --surface: #F2ECE2; --dark: #1C1814; --ink: #1F1B17;
+      --muted: #6C635A; --line: rgba(31,27,23,0.14); --taupe: #8F6D4D; --gold: #A7896C;
+      --serif: 'Cormorant Garamond', Georgia, serif; --sans: 'Raleway', -apple-system, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
-      font-size: 15.5px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.1; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
     a { color: inherit; text-decoration: none; }
-    .top-nav {
-      border-bottom: 1px solid var(--line);
-      background: var(--paper);
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
+    .top { border-bottom: 1px solid var(--line); padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+    .top a.back { color: var(--muted); }
+    .top a.back:hover { color: var(--taupe); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+    .logo { display: block; height: 52px; width: auto; margin: 0 auto 28px; }
+    .eyebrow { text-align: center; font-size: 10.5px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--taupe); }
+    h1 { text-align: center; font-family: var(--serif); font-weight: 300; font-size: clamp(38px, 6vw, 58px); line-height: 1.08; margin: 14px 0 18px; }
+    .lead { text-align: center; color: var(--muted); max-width: 48ch; margin: 0 auto 48px; }
+    .price-box { background: var(--dark); color: #FAF7F2; padding: 48px 40px; text-align: center; }
+    .price-label { font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; color: #D7BEA2; }
+    .price-num { display: block; font-family: var(--serif); font-weight: 300; font-size: 64px; line-height: 1.05; margin: 10px 0 12px; }
+    .deposit { font-size: 14px; color: rgba(250,247,242,0.75); margin-bottom: 32px; }
+    .btn-primary { display: block; max-width: 400px; margin: 0 auto 14px; padding: 16px 24px; background: #FAF7F2; color: var(--dark); font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; transition: background 0.25s, color 0.25s; }
+    .btn-primary:hover { background: var(--gold); color: #FAF7F2; }
+    .btn-secondary { display: block; max-width: 400px; margin: 0 auto; padding: 14px 24px; border: 1px solid rgba(250,247,242,0.35); color: #FAF7F2; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; transition: border-color 0.25s; }
+    .btn-secondary:hover { border-color: #D7BEA2; color: #D7BEA2; }
+    .included { margin-top: 52px; border-top: 1px solid var(--line); }
+    .included h2 { font-family: var(--serif); font-weight: 400; font-size: 28px; padding: 28px 0 14px; }
+    .included ul { list-style: none; }
+    .included li { padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14.5px; }
+    .foot-note { margin-top: 40px; text-align: center; font-size: 13.5px; color: var(--muted); }
+    .foot-note a { border-bottom: 1px solid var(--taupe); }
+    @media (max-width: 640px) {
+      .top { padding: 12px 16px; font-size: 10px; }
+      .wrap { padding: 48px 18px 72px; }
+      .price-box { padding: 36px 22px; }
+      .price-num { font-size: 52px; }
     }
-    .top-nav .brand { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; font-weight: 600; }
-    .top-nav .back { font-size: 13.5px; color: var(--muted); font-weight: 500; }
-    .top-nav .back:hover { color: var(--ink); }
-    .eyebrow {
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 50px;
-      padding: 0 28px;
-      border-radius: 999px;
-      font-size: 15px;
-      font-weight: 600;
-      transition: all 0.2s ease;
-      border: 1.5px solid transparent;
-      cursor: pointer;
-    }
-
-
-.claim-hero{padding:64px 0 36px;text-align:center}
-.claim-hero h1{font-size:clamp(40px,7vw,64px);margin:12px auto 18px}
-.claim-hero p{color:var(--muted);max-width:36em;margin:0 auto 10px;font-size:18px}
-.claim-wrap{width:min(760px,100% - 40px);margin-inline:auto}
-.incl{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;margin:18px 0}
-.incl h2{font-size:30px;margin-bottom:16px}
-.incl ul{list-style:none;display:grid;gap:11px}
-.incl li{padding-left:28px;position:relative}
-.incl li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-left:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(-45deg)}
-.price{background:var(--strip-bg);color:var(--strip-ink);border-radius:var(--r);padding:34px 28px;text-align:center;margin:18px 0}
-.price small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-on-dark)}
-.price b{display:block;font-size:64px;line-height:1.05;color:#fff;margin:6px 0 4px}
-.price p{color:var(--strip-muted)}
-.price .deposit{color:#fff;font-size:17px;margin-top:6px}
-.price .btn{width:100%;max-width:380px}
-.price .btn.eh-book{margin-top:22px;background:#fff;color:var(--strip-bg);border-color:#fff}
-.price .btn.eh-book:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
-.price .btn.secondary-deposit{margin-top:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.55);min-height:44px;font-size:14px;padding:0 22px}
-.price .btn.secondary-deposit:hover{background:rgba(255,255,255,.12);border-color:#fff}
-.price .soon{display:none;margin-top:8px;font-size:14px;color:var(--accent-on-dark)}
-.price.pending .soon{display:block}
-.care{border:1px dashed var(--accent);border-radius:var(--r);padding:22px 26px;margin:18px 0;color:var(--muted)}
-.care b{color:var(--ink);font-weight:600}
-.after{text-align:center;color:var(--muted);margin:26px 0 10px}
-.q{text-align:center;margin:10px 0}
-.q:last-child{margin-bottom:70px}
-.q a{color:var(--brand);text-underline-offset:3px}
-
-@media (max-width: 767px) {
-      .top-nav { padding: 13px 18px; gap: 12px; flex-wrap: nowrap; }
-      .top-nav .brand { white-space: nowrap; font-size: 21px; flex: 0 0 auto; }
-      .top-nav .back { font-size: 12.5px; line-height: 1.3; text-align: right; }
-      .claim-hero { padding: 40px 0 24px; }
-      .claim-hero h1 { font-size: 42px; }
-      .claim-hero p { font-size: 16px; }
-      .incl { padding: 24px 20px; }
-      .price { padding: 30px 18px; }
-      .price b { font-size: 56px; }
-      .price .btn { padding: 12px 16px; font-size: 15px; line-height: 1.25; text-align: center; }
-      .price .btn.secondary-deposit { font-size: 14px; padding: 10px 16px; }
-      .care { padding: 20px 18px; }
-    }
-  
-
-    /* brand restyle v2 */
-    :root { --bg:#FFFFFF; --paper:#FBF9F6; --soft:#F8F4EB; --ink:#181818; --muted:#5F5A55; --line:#E3DCD3; --brand:#8F6D4D; --accent:#8F6D4D; --strip-bg:#2D2826; --strip-ink:#F8F4EB; --strip-muted:#CFC6BC; --accent-on-dark:#E8CF9C; --r:4px; }
-    body { background:#FFFFFF; color:var(--ink); font-family:'Raleway', sans-serif; }
-    h1,h2,h3 { font-family:'Cormorant Garamond', Georgia, serif; font-weight:500; }
-    .top-nav { background:#EAE9E4; border-bottom:1px solid #DAD6CE; }
-    .top-nav .brand { font-family:'Cormorant Garamond', Georgia, serif; }
-    .btn { border-radius:2px; text-transform:uppercase; letter-spacing:.12em; font-size:13px; font-weight:500; }
-    .eyebrow { color:#8F6D4D; letter-spacing:.24em; }
-    .price .btn.eh-book { background:#FFFFFF; color:#2D2826; }
-
-    .claim-logo { display:block; height:64px; width:auto; margin:0 auto 22px; }
-    .claim-logo.on-dark { background:#333333; padding:10px 16px; height:70px; box-sizing:content-box; }
-    @media (max-width: 767px) { .claim-logo { height:52px; margin-bottom:18px; } .claim-logo.on-dark { height:54px; } }
   </style>
 </head>
 <body>
-  <header class="top-nav">
-    <a href="../" class="brand">Edit Haus</a>
-    <a href="../" class="back">&larr; Back to Utah Facial Plastics Preview</a>
-  </header>
+  <div class="top">
+    <a href="../">Edit Haus</a>
+    <a href="../" class="back">&larr; Back to Preview</a>
+  </div>
+  <main class="wrap">
+    <img class="logo" src="../assets/logo.webp" alt="Utah Facial Plastics" />
+    <div class="eyebrow">Custom Website Launch &middot; Draper, Utah</div>
+    <h1>Launch this website for Utah Facial Plastics.</h1>
+    <p class="lead">Everything customized around your surgeons, procedures, before-and-after galleries and online booking, built and launched by Edit Haus.</p>
 
-  <main class="claim-wrap">
-    <section class="claim-hero">
-      <img class="claim-logo" src="../assets/logo.webp" alt="Utah Facial Plastics" />
-      <div class="eyebrow">CUSTOM WEBSITE FOR UTAH FACIAL PLASTICS</div>
-      <h1>Make this website yours.</h1>
-      <p>We designed this custom homepage concept specifically for Utah Facial Plastics in Draper, Utah. Ready to customize, connect your booking system, and launch on your domain.</p>
-    </section>
+    <div class="price-box">
+      <span class="price-label">Complete Website Build &middot; One-Time</span>
+      <strong class="price-num">$1,499</strong>
+      <p class="deposit">$749.50 (50% deposit) to begin customization, with the balance due at launch.</p>
+      <a class="btn-primary" href="mailto:edithausagency@gmail.com?subject=Complimentary%2015-Minute%20Call%20-%20Utah%20Facial%20Plastics">Book a complimentary 15-minute call</a>
+      <a class="btn-secondary" href="mailto:edithausagency@gmail.com?subject=I%27d%20like%20to%20get%20started%20on%20my%20new%20website%20-%20Utah%20Facial%20Plastics">$749.50 Deposit to Get Started</a>
+    </div>
 
-    <section class="incl">
+    <div class="included">
       <h2>What is included</h2>
       <ul>
-        <li>Full custom design and development tailored to Utah Facial Plastics</li>
-        <li>Your real provider portraits, bios, services, and locations polished and integrated</li>
+        <li>Full customization of this luxury homepage concept for Utah Facial Plastics</li>
+        <li>Mobile and desktop optimization across every screen size</li>
         <li>Direct integration with your online booking system and patient intake forms</li>
-        <li>Mobile and desktop optimization for fast loading and seamless patient conversion</li>
-        <li>Complete ownership of your finished website upon launch on your domain</li>
+        <li>Your full surgeon and injector bios, photography, procedure details and locations</li>
+        <li>Launch on your existing domain with zero downtime</li>
       </ul>
-    </section>
+    </div>
 
-    <section class="price">
-      <small>ONE-TIME INVESTMENT</small>
-      <b>$1,499</b>
-      <p>Includes final customizations, development, mobile optimization, and official launch.</p>
-      <p class="deposit">$749.50 (50% deposit) to begin customization, with the balance due at launch.</p>
-      <a class="btn eh-book" href="mailto:edithausagency@gmail.com?subject=Complimentary%2015-Minute%20Call%20-%20Utah%20Facial%20Plastics">Book a complimentary 15-minute call</a>
-      <br />
-      <a class="btn secondary-deposit" href="mailto:edithausagency@gmail.com?subject=I%27d%20like%20to%20get%20started%20on%20my%20new%20website%20-%20Utah%20Facial%20Plastics">$749.50 Deposit to Get Started</a>
-    </section>
-
-    <section class="care">
-      <b>Zero ongoing lock-in.</b> Once launched, the finished website is 100% yours. Optional monthly social media management and content support from Edit Haus is available if you ever want a partner for growth.
-    </section>
-
-    <p class="after">Questions before we hop on a call? Email Caty and Hannah anytime at <a href="mailto:edithausagency@gmail.com" style="text-decoration:underline;">edithausagency@gmail.com</a>.</p>
-    <p class="q"><a href="../">View the Utah Facial Plastics homepage preview again</a> · <a href="https://the-edit-haus.com">Visit Edit Haus</a></p>
+    <p class="foot-note">Questions before we hop on a call? Email Caty and Hannah anytime at <a href="mailto:edithausagency@gmail.com">edithausagency@gmail.com</a>.<br/><br/><a href="../">View the homepage preview again</a> &middot; <a href="https://the-edit-haus.com">Visit Edit Haus</a></p>
   </main>
 </body>
 </html>
