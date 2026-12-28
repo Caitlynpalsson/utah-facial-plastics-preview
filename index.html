@@ -7,7 +7,7 @@
   <title>Utah Facial Plastics | Homepage Concept by Edit Haus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0E1014;
@@ -425,6 +425,72 @@
       .hero h1 { font-size: 32px; }
     }
   
+
+    /* brand restyle v2: Utah Facial Plastics (cream, gold butterfly, Cormorant + Raleway) */
+    :root {
+      --bg: #FFFFFF;
+      --paper: #FFFFFF;
+      --soft: #F8F4EB;
+      --ink: #181818;
+      --muted: #5F5A55;
+      --line: #E3DCD3;
+      --brand: #8F6D4D;
+      --accent: #8F6D4D;
+      --strip-bg: #EAE9E4;
+      --strip-ink: #181818;
+      --strip-muted: #5F5A55;
+      --accent-on-dark: #F1E2C4;
+      --r: 6px;
+    }
+    body { background: #FFFFFF; color: var(--ink); font-family: 'Raleway', -apple-system, sans-serif; }
+    h1, h2, h3, .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; letter-spacing: 0; }
+    .preview-bar { background: #2D2826; color: #F1EBE6; }
+    .preview-bar span { color: #CFC6BC; }
+    .preview-bar a { color: #E8CF9C; border-bottom-color: rgba(232,207,156,0.45); }
+    header.site-nav { background: rgba(234,233,228,0.96); border-bottom: 1px solid #DAD6CE; }
+    .nav-inner { height: 84px; }
+    .brand-mark { display: inline-flex; align-items: center; flex: 0 0 auto; }
+    .brand-mark img { display: block; height: 66px; width: auto; }
+    .nav-links { color: #181818; text-transform: uppercase; letter-spacing: 0.09em; font-size: 12.5px; font-weight: 500; }
+    .nav-links a:hover { color: #8F6D4D; }
+    .btn { border-radius: 2px; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 500; font-size: 12.5px; }
+    .btn-primary { background: #8F6D4D; color: #FFFFFF; }
+    .btn-primary:hover { background: #A7896C; color: #FFFFFF; }
+    .nav-inner .btn-primary { background: #FFFFFF; color: #181818; border-color: #FFFFFF; }
+    .nav-inner .btn-primary:hover { background: #8F6D4D; color: #FFFFFF; border-color: #8F6D4D; }
+    .btn-outline { background: #FFFFFF; border-color: #B1A79C; color: #181818; }
+    .btn-outline:hover { border-color: #8F6D4D; color: #8F6D4D; }
+    .hero { padding: 60px 0 48px; background: linear-gradient(180deg, #FBF9F6 0%, #FFFFFF 100%); }
+    .hero h1 { font-weight: 500; letter-spacing: 0; font-size: clamp(40px, 4.8vw, 62px); }
+    .hero-sub { font-weight: 400; }
+    .eyebrow { color: #8F6D4D; letter-spacing: 0.24em; font-weight: 600; }
+    .hero-media { background: #F1EBE6; border-color: #E3DCD3; box-shadow: none; border-radius: 4px; padding: 12px; }
+    .hero-frame { border-radius: 2px; }
+    .team-strip { background: #F8F4EB; border-color: #EAE2D6; }
+    .team-strip-head h2 { font-weight: 500; }
+    .bubble-ring { background: #FFFFFF; border-color: #C9B08A; }
+    .stats-band { background: #EAE9E4; color: #181818; border-top: 1px solid #DAD6CE; border-bottom: 1px solid #DAD6CE; }
+    .stat-num { color: #8F6D4D; font-weight: 500; font-size: 40px; }
+    .stat-label { color: #5F5A55; }
+    .svc-card { background: #FFFFFF; border-radius: 4px; }
+    .svc-card:hover { border-color: #C9B08A; }
+    .svc-card h3 { font-weight: 600; }
+    .why-wrap { background: #F1EBE6; border-color: #E3DCD3; }
+    .why-list li { background: #FFFFFF; border-color: #E3DCD3; border-radius: 3px; }
+    .loc-card { border-radius: 4px; background: #FBF9F6; }
+    .cta-box { background: #2D2826; border: 0; border-radius: 4px; }
+    .cta-box h2 { color: #FFFFFF; font-weight: 500; }
+    .cta-box p { color: #CFC6BC; }
+    .cta-box .btn-light { background: #FFFFFF; color: #2D2826; }
+    .cta-box .btn-light:hover { background: #E8CF9C; color: #2D2826; }
+    .cta-box .btn-ghost { border-color: rgba(255,255,255,0.45); color: #FFFFFF; }
+    footer { background: #EAE9E4; border-top: 1px solid #DAD6CE; color: #5F5A55; }
+    @media (max-width: 767px) {
+      .nav-inner { height: auto; }
+      .brand-mark img { height: 48px; }
+      header.site-nav .nav-inner { padding: 8px 0; min-height: 62px; }
+      .hero h1 { font-size: 38px; }
+    }
   </style>
 </head>
 <body>
@@ -435,7 +501,7 @@
 
   <header class="site-nav">
     <div class="container nav-inner">
-      <a href="#" class="brand-mark">Utah Facial Plastics</a>
+      <a href="#" class="brand-mark"><img src="assets/logo.webp" alt="Utah Facial Plastics" width="900" height="318" /></a>
       <nav class="nav-links">
         <a href="#team">Our Surgeons &amp; Injectors</a>
         <a href="#treatments">Treatments</a>
